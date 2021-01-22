@@ -2,36 +2,38 @@
 
 ## Module data
 
-A module is stored in a JS object in a separate file (e.g. `PainEducationScript.js`). This can be imported by the ModuleParser to render the appropriate content. The module consists of a title, the `submodule-count` and an array of `submodules`.
+### Module data structure
+A module is a JSON stored as a JS object in a separate file (e.g. `PainEducationScript.js`). This can be imported by the ModuleParser to render the appropriate content. The module consists of a `module-title`, the `submodule-count` and an array of `submodules`.
 ```
 const PainEducationScript = {
     "module-title": "Pijneducatie",
     "submodule-count": 6,
-    "submodules": [{"PE-MOD1": {
-        "title": "Ontstaan van pijn",
-        "title-markup": ["Ontstaan", "van pijn"],
-        "part": 1,
-        "description": "In dit onderdeel zien we hoe pijn ontstaat en de weg die prikkels moeten afleggen naar onze hersenen.",
-        "duration": "10 minuten",
-        "type": "Informatief",
-        "image": "new-ideas",
-        "cards": [],
-    },
-    {"PE-MOD2": {
-        "title": "Rol van het brein",
-        "title-markup": ["Rol van", "het brein"],
-        "part": 2,
-        "description": "In dit onderdeel bespreken we welke rol ons brein heeft in het verwerken van onze prikkels, en onze pijnervaring.",
-        "duration": "15 minuten",
-        "type": "Informatief",
-        "image": "new-ideas",
-        "cards": [{}]
-    }}]
+    "submodules": [
+        {"PE-MOD1": {
+            "title": "How pain emerges",
+            "title-markup": ["How pain", "emerges"],
+            "part": 1,
+            "description": "Lorem ipsum",
+            "duration": "10 minutes",
+            "type": "Informative",
+            "image": "new-ideas",
+            "cards": [{ ... }]
+        }},
+        {"PHE-MOD2": { ... }}, 
+    ... ]
 }
-
 export default PainEducationScript;
 ```
-
+### Submodule data structure
+Each `Module` consists of an array of `submodules`, which contain the following information:
+* `title` {String}: The title of the submodules.
+* `title-markup` {Array[String]}: The title with each array-entry being a new line (used for formatting).
+* `part` {Int}: The number of the submodule.
+* `description` {String}: The short description of the module.
+* `duration` {String}: The duration of the module.
+* `type` {String}: The type of module it is (e.g. Informative, Interactive, etc.).
+* `image` {String}: The image SVG title that represents the module.
+* `cards` {Array[CardJSON]}: The cards that make up the module (see below).
 ## User data
 This describes the format that is used to store the user data.
 ```
