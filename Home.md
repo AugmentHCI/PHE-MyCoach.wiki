@@ -3,10 +3,11 @@
 ## Module data
 
 ### `Module` data structure
-A module is a JSON stored as a JS object in a separate file (e.g. `PainEducationScript.js`). This can be imported by the ModuleParser to render the appropriate content. The module consists of a `module-title`, the `submodule-count` and an array of `submodules`.
+A module is a JSON stored as a JS object in a separate file (e.g. `PainEducationScript.js`). This can be imported by the ModuleParser to render the appropriate content. The module consists of a unique `id`, a `title`, the `submodule-count` and an array of `submodules`.
 ```
 const PainEducationScript = {
-    "module-title": "Pijneducatie",
+    "id": "PE",
+    "title": "Pijneducatie",
     "submodule-count": 6,
     "submodules": [ { ... } ]
 }
