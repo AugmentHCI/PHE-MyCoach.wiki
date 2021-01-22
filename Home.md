@@ -26,14 +26,14 @@ export default PainEducationScript;
 ```
 ### `Submodule` data structure
 Each `Module` consists of an array of `submodules`, which contain the following information:
-* `title` {String}: The title of the submodules.
-* `title-markup` {Array[String]}: The title with each array-entry being a new line (used for formatting).
-* `part` {Int}: The number of the submodule.
-* `description` {String}: The short description of the module.
-* `duration` {String}: The duration of the module.
-* `type` {String}: The type of module it is (e.g. Informative, Interactive, etc.).
-* `image` {String}: The image SVG title that represents the module.
-* `cards` {Array[Card]}: The cards that make up the module (see below).
+* `title` `{String}`: The title of the submodules.
+* `title-markup` `{Array[String]}`: The title with each array-entry being a new line (used for formatting).
+* `part` `{Int}`: The number of the submodule.
+* `description` `{String}`: The short description of the module.
+* `duration` `{String}`: The duration of the module.
+* `type` `{String}`: The type of module it is (e.g. Informative, Interactive, etc.).
+* `image` `{String}`: The image SVG title that represents the module.
+* `cards` `{Array[Card]}`: The cards that make up the module (see below).
 
 ### `Card` data structure
 Cards are formatted in JSON, and contain the following fields:
