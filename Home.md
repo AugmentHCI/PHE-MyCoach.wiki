@@ -38,12 +38,12 @@ Each `Module` consists of an array of `submodules`, which contain the following 
 ### `Card` data structure
 Cards are formatted in JSON, and contain the following fields:
 * `id` `{String}`: A unique ID of the card (module code - submodule code - card id, e.g. `"PE-MOD1-CARD1"`)
-* `title` `{String}`: The header title used for the card.
+* `title` `{String}`: The title used for the card header.
 * `contents` `{Array[Content]}`: The array of contents that belong to the card.
 
 ```
 {  "id": "PE-MOD1-CARD1",
-   "header": "Inleiding",
+   "title": "Inleiding",
    "card-contents": [ { ... } ]
 }
 ```
