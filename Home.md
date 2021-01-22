@@ -14,7 +14,7 @@ export default PainEducationScript;
 ```
 ### `Submodule` data structure
 Each `Module` consists of an array of `submodules`, which contain the following information:
-* `code` `{String}`: The unique code of the submodule.
+* `id` `{String}`: The unique ID of the submodule.
 * `title` `{String}`: The title of the submodules.
 * `title-markup` `{Array[String]}`: The title with each array-entry being a new line (used for formatting).
 * `part` `{Int}`: The number of the submodule.
@@ -24,7 +24,7 @@ Each `Module` consists of an array of `submodules`, which contain the following 
 * `image` `{String}`: The image SVG title that represents the module.
 * `cards` `{Array[Card]}`: The cards that make up the module (see below).
 ```
-{ "code": "PE-MOD1",
+{ "id": "PE-MOD1",
   "title": "How pain emerges",
   "title-markup": ["How pain", "emerges"],
   "part": 1,
@@ -37,12 +37,12 @@ Each `Module` consists of an array of `submodules`, which contain the following 
 ```
 ### `Card` data structure
 Cards are formatted in JSON, and contain the following fields:
-* `code` `{String}`: A unique code of the card (module code - submodule code - card id, e.g. `"PE-MOD1-CARD1"`)
+* `id` `{String}`: A unique ID of the card (module code - submodule code - card id, e.g. `"PE-MOD1-CARD1"`)
 * `title` `{String}`: The header title used for the card.
 * `contents` `{Array[Content]}`: The array of contents that belong to the card.
 
 ```
-{  "code": "PE-MOD1-CARD1",
+{  "id": "PE-MOD1-CARD1",
    "header": "Inleiding",
    "card-contents": [ { ... } ]
 }
